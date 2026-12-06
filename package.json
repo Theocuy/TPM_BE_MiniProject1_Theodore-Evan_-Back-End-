@@ -1,0 +1,12 @@
+{
+  "name": "tpm-be-miniproject1-theodore-evan",
+  "version": "1.0.0",
+  "description": "Katalog Biji Kopi Nusantara - Mini Project 1 TPM Back End (HTML & Vanilla JavaScript ES Modules)",
+  "type": "module",
+  "scripts": {
+    "start": "npx live-server --port=5500"
+  },
+  "keywords": ["html", "javascript", "es-modules", "dom", "async-await"],
+  "author": "Theodore Evan",
+  "license": "ISC"
+}
